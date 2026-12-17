@@ -36,7 +36,7 @@ by M0rPH3U53
 
 ## <span style="color: #dddddd;">👁️</span> **Massap**
 
-```shell
+```
 ┌─[m0rph3u5@parrot]─[~/Documents]
 └──╼ $sudo ./massap.sh
 
